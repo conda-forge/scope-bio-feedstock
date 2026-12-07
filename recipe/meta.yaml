@@ -1,4 +1,4 @@
-{% set version = "0.2.1" %}
+{% set version = "0.3.0" %}
 
 package:
   name: scope-bio
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/scope-bio/scope_bio-{{ version }}.tar.gz
-  sha256: 2259f2b04d37b4605e6a28808d5a5b7aaa2a7776b081b118d4b2295101a3645c
+  sha256: eef23e17361a8a0593f9152d0570c3f19625f911d6c053fa2a44a18c07766275
 
 build:
   noarch: python
